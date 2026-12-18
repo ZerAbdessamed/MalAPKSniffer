@@ -1,0 +1,1 @@
+Dynamic analysis is intentionally not enabled in this lightweight release. Do not execute untrusted APKs on the host. Future integration must use disposable, isolated Android emulators with controlled networking and artifact collection.
